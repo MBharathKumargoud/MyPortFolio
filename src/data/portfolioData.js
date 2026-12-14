@@ -121,6 +121,29 @@ export const projects = [
     liveUrl: "https://expensetrackerc7.netlify.app/",
     githubUrl: "https://github.com/MBharathKumargoud/Expense-Tracker",
   },
+  {
+    id: "03",
+    slug: "api-hub",
+    title: "API Hub",
+    subtitle: "FULL-STACK API DISCOVERY & TESTING PLATFORM",
+    description:
+      "A full-stack web platform that enables developers to discover, explore, compare, and test APIs from multiple providers in one place. Features user authentication, API categorization, pricing information, interactive API testing, and personalized API management.",
+    architecture: "React SPA → Spring Boot REST API → JWT Authentication → MySQL Database → Cloud Deployment",
+    features: [
+      "Centralized API discovery platform featuring 50 APIs across 9 categories",
+      "User registration, login, and JWT-based authentication",
+      "Email-based OTP password reset functionality using Resend",
+      "API exploration with category filters and search functionality",
+      "API pricing comparison across Free, Freemium, and Paid plans",
+      "Interactive API request builder for testing HTTP endpoints",
+      "API documentation and detailed provider information",
+      "Responsive UI with light and dark theme support",
+      "Deployed using Netlify, Render, and Aiven",
+    ],
+    tech: ["React.js", "Spring Boot", "Java", "MySQL", "JWT", "Tailwind CSS", "Resend"],
+    liveUrl: "https://api-hub-connect.netlify.app/",
+    githubUrl: "",
+  },
 ];
 
 export const experience = [
