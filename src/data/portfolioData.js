@@ -23,7 +23,7 @@ export const personalInfo = {
     leetcode: "https://leetcode.com/u/BHARATHKUMARGOUD/",
     hackerrank: "https://www.hackerrank.com/profile/25r25a0505",
   },
-  resumeUrl: "/M_Bharath_Kumar_Goud_Resume.pdf",
+  resumeUrl: "D:\\25R25A0505\\MYcertificates\\portfolio\\M_Bharath_Kumar_Goud_Resume.pdf",
 };
 
 export const aboutContent = {
